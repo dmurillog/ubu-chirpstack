@@ -1,0 +1,13 @@
+# Environment variables
+.env.local
+
+# Docker volumes data
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
