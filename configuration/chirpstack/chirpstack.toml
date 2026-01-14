@@ -33,6 +33,11 @@ id="eu868"
 description="Europe 868MHz"
 common_name="EU868"
 
+  [regions.gateway.backend.mqtt]
+  event_topic="eu868/gateway/+/event/+"
+  command_topic="eu868/gateway/{{ gateway_id }}/command/{{ command }}"
+  server="tcp://mosquitto:1883/"
+
   [[regions.channels]]
   frequency=868100000
   bandwidth=125000
